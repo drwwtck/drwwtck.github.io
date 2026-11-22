@@ -1,20 +1,34 @@
 function moveScenery() {
   // TODO 2: Move background scenery based on current level speed
+  const backMountains = scenery.mountainsBack.instances;
+  const midMountains = scenery.mountainsMiddle.instances;
+  const frontMountains = scenery.mountainsFront.instances;
 
-  for (var i = 0; i < scenery.building.instances.length ; i++) {
-    var buildingInstance = scenery.building.instances[i];
-    buildingInstance.x += buildingInstance.speedX + currentLevel.speed;
-    if (buildingInstance.x + buildingInstance.width < 0) {
-      buildingInstance.x = scenery.building.loopWidth;
+  for(let i = 0 ; i < backMountains.length ; i++){
+    backMountains[i].x += backMountains[i].speedX + currentLevel.speed;
+    const overlap = 20;
+    const loopedDist = backMountains[i].width - overlap;
+    if(backMountains[i].x + backMountains[i].width < 0){
+      backMountains[i].x += loopedDist * 2;
     }
   }
-  for (var i = 0; i < scenery.lamp.instances.length ; i++) {
-    var lampInstance = scenery.lamp.instances[i];
-    lampInstance.x -= lampInstance.speedX + currentLevel.speed;
-    if (lampInstance.x + lampInstance.width < 0) {
-      lampInstance.x = scenery.lamp.loopWidth;
+    for(let i = 0 ; i < midMountains.length ; i++){
+    midMountains[i].x += midMountains[i].speedX + currentLevel.speed;
+    const overlap = 150;
+    const loopedDist = midMountains[i].width - overlap;
+    if(midMountains[i].x + midMountains[i].width < 0){
+      midMountains[i].x += loopedDist * 2;
     }
   }
+    for(let i = 0 ; i < frontMountains.length ; i++){
+    frontMountains[i].x += frontMountains[i].speedX + currentLevel.speed;
+    const overlap = 20;
+    const loopedDist = frontMountains[i].width - overlap;
+    if(frontMountains[i].x + frontMountains[i].width < 0){
+      frontMountains[i].x += loopedDist * 2;
+    }
+  }
+ 
 }
 
 function generateLevel() {
@@ -35,7 +49,10 @@ function create(obj) {
   obj.type is the string value that dicatates what is being created, which should match a key in const objType. obj.type would give a string that matches with a key to give make'...'
 
   objType[obj.type] is a place holder for the name of the function call so once (obj) is added at the end the computer reads it as such
-  */
+  *///conditional added so only 'truthy' runs... only if the type exists so nothing breaks and it skips anything that is undefined// 
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
   const objType = {
     obstacle: makeObstacle,
     enemy: makeEnemy,
@@ -44,7 +61,7 @@ function create(obj) {
     platform: makePlatform,
   } ;
 
-//conditional added so only 'truthy' runs... only if the type exists so nothing breaks and it skips anything that is undefined// 
+
 
 if (objType[obj.type]){
   objType[obj.type](obj);
@@ -53,10 +70,22 @@ if (objType[obj.type]){
 
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
+  var matches = [];
+
+    for(let i = 0 ; i < gameObjects.length ; i++){
+      if(gameObjects[i].type === type){
+        matches.push(gameObjects[i])
+      }
+  }
+  return matches;
 }
 
 function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
+  for (let i = 0 ; i < objectList.length ; i++){
+    let obj = objectList[i];
+    obj.x += obj.speedX - currentLevel.speed
+  }
 }
 
 function handleProjectileCollisions() {

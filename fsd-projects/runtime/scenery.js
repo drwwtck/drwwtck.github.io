@@ -21,24 +21,34 @@ const scenery = {
     loopWidth: 1400,
     instances: [],
   },
-  mountainBack: {
-    imageUrl: "images/backgrounds/mountains/mountainBack.png",
-    loopWidth: 0,
+  mountainsBack: {
+    imageUrl: "images/backgrounds/mountains/mountainsBack.png",
+    loopWidth: 2800,
     instances: [
-      { x: 25, width: 360, height: 243, speedX: -2},
-      { x: 340, width: 200, height: 300, speedX: -2},
-      {},
-      {},
+      //main//
+      {x: 0, width: 2800, height: 650, speedX: -2.5},
+      //duplicate//
+      {x: 2800, width: 2800, height: 650, speedX: -2.5},
     ],
   },
-    mountainMiddle: {
-    imageUrl: "images/backgrounds/mountains/mountainMiddle.png",
-    loopWidth: 0,
-    instances: [],
+  mountainsMiddle: {
+    imageUrl: "images/backgrounds/mountains/mountainsMiddle.png",
+    loopWidth: 2800,
+    instances: [
+      //main//
+      {x: 0, width: 2800, height: 650, speedX: -3},
+      //duplicate//
+      {x: 2800, width: 2800, height: 650, speedX: -3},
+    ],
   },
-  mountainFront: {
-    imageUrl: "images/backgrounds/mountains/mountainFront.png",
-    loopWidth: 0,
-    instances: [],
+  mountainsFront: {
+    imageUrl:"images/backgrounds/mountains/mountainsFront.png",
+    loopWidth: 2800,
+    instances: [
+      //main//
+      {x: 0, width: 2800, height: 650, speedX: -3.5},
+      //duplicate//
+      {x: 2800, width: 2800, height: 650, speedX: -3.5},
+    ],
   },
 };

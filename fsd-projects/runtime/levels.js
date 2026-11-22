@@ -36,7 +36,7 @@ const LEVELS = [
   },
   {
     name: "Level 2",
-    speed: 3,
+    speed: 1,
     gameObjects: [
       { type: "obstacle", kind: "spikes", x: 1600, y: groundY },
       { type: "enemy", kind: "bug", x: 1600, y: groundY },
