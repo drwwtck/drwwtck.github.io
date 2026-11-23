@@ -4,12 +4,120 @@ const LEVELS = [
   {
     name: "Level 1",
     speed: 2,
-    gameObjects: [],
+    gameObjects: [
+     //PLATFORMS//
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 600,
+        y: groundY - 50,
+        contactHealthChange: -100,
+      },
+      { 
+        type: "platform", 
+        kind: "basicPlatform", 
+        x: 700, 
+        y: groundY - 100 
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 850,
+        y: groundY - 150,
+        contactHealthChange: -10,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1000,
+        y: groundY - 80,
+        hp: 0,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1150,
+        y: groundY - 150
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1250,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1350,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1450,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1550,
+        y: groundY - 150,
+      },
+      //OBSTaCLES//
+      // repeat spikes function call here//
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 1275,
+        y: groundY - 200,
+        contactHealthChange: -50
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 1475,
+        y: groundY - 200,
+        contactHealthChange: -50
+      },
+      //ENEMIES//
+      {
+
+      },
+      //POWERUPS//
+      {
+
+      },
+      //GOAL//
+      {
+
+      },
+    ],
   },
   {
     name: "Level 2",
     speed: 1,
-    gameObjects: [],
+    gameObjects: [
+      //PLATFORMS//
+      {
+
+      },
+      //OBSTaCLES//
+      {
+
+      },
+      //ENEMIES//
+      {
+
+      },
+      //POWERUPS//
+      {
+
+      },
+      //GOAL//
+      {
+
+      },
+    ],
   },
 ];
 
@@ -97,8 +205,8 @@ const DEFAULT_VALUES = {
   },
   platform: {
     basicPlatform: {
-      imageUrl: "images/interactable/basic-platform.png",
-      width: 200,
+      imageUrl: "images/interactable/cloudPlatform.png",
+      width: 100,
       height: 50,
       hitWidth: 200,
       hitHeight: 50,
