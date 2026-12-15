@@ -42,19 +42,19 @@ const LEVELS = [
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 1250,
+        x: 1225,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1300,
         y: groundY - 150,
       },
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 1350,
-        y: groundY - 150,
-      },
-      {
-        type: "platform",
-        kind: "basicPlatform",
-        x: 1450,
+        x: 1425,
         y: groundY - 150,
       },
       {
@@ -152,15 +152,8 @@ const LEVELS = [
       {
         type: "obstacle",
         kind: "spikes",
-        x: 1275,
-        y: groundY - 200,
-        contactHealthChange: -50
-      },
-      {
-        type: "obstacle",
-        kind: "spikes",
-        x: 1475,
-        y: groundY - 200,
+        x: 1275 -25,
+        y: groundY - 150,
         contactHealthChange: -50
       },
       {
