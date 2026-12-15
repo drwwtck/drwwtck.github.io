@@ -63,7 +63,91 @@ const LEVELS = [
         x: 1550,
         y: groundY - 150,
       },
-      //OBSTaCLES//
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1675,
+        y: groundY - 250,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1800,
+        y: groundY - 300,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1925,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2025,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2125,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2225,
+        y: groundY,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2350,
+        y: groundY - 125,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2475,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2625,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2800,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2875,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3025,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2950,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3100,
+        y: groundY - 150,
+      },
+      //OBSTACLES//
       // repeat spikes function call here//
       {
         type: "obstacle",
@@ -79,9 +163,41 @@ const LEVELS = [
         y: groundY - 200,
         contactHealthChange: -50
       },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 2900,
+        y: groundY - 100,
+        contactHealthChange: -50
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 3050,
+        y: groundY - 100,
+        contactHealthChange: -50
+      },
       //ENEMIES//
       {
-
+        type: "enemy",
+        kind: "bug",
+        x: 600,
+        y: groundY - 100,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 2225,
+        y: groundY - 300,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 2950,
+        y: groundY - 200,
+        hp: 1,
       },
       //POWERUPS//
       {
@@ -89,7 +205,10 @@ const LEVELS = [
       },
       //GOAL//
       {
-
+        type: "goal",
+        kind: "flag",
+        x: 3150,
+        y: groundY - 200,
       },
     ],
   },
