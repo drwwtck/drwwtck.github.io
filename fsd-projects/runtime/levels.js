@@ -194,7 +194,16 @@ const LEVELS = [
       },
       //POWERUPS//
       {
-
+        type: "powerup",
+        kind: "healthUp",
+        x: 884,
+        y: groundY - 180,
+      },
+      {
+        type: "powerup",
+        kind: "healthUp",
+        x: 1834,
+        y: groundY - 330,
       },
       //GOAL//
       {

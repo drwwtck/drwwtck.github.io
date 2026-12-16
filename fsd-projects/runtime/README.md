@@ -684,7 +684,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
 6. **Check for a collision between projectile and object**
 
    - For each pair of `currentProjectile` and `currentObject`, use a conditional to check if they are colliding.
-   - Call the helper function `isCollidingWithProjectile(currentProjectile, currentObject)` inside your conditional, which will tell you if the projectile hits the object.
+   - Call the helper function `isCollidingWithProjectile(currentObject, currentProjectile)` inside your conditional, which will tell you if the projectile hits the object.
    - If this function returns `true`, it means the projectile has hit the object.
    - At this point, your code should look roughly like this:
 
@@ -693,7 +693,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
        var currentObject = ...; // get current object
        for ( ... ) { // loop over projectiles
            var currentProjectile = ...; // get current projectile
-           if (isCollidingWithProjectile(currentProjectile, currentObject) === true) {
+           if (isCollidingWithProjectile(currentObject, currentProjectile) === true) {
                // Handle collision here
            }
        }
@@ -702,7 +702,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
 
 7. **Handle the collision**
 
-   - When a collision is detected (the condition is true), call the helper function `handleProjectileObjectCollision(i, j)`. This function will handle damage and score calculations for you.
+   - When a collision is detected (the condition is true), call the helper function `handleProjectileObjectCollision(j, i)`. The helper expects the projectile index first and the game-object index second, so use `j` before `i`. This function will handle damage and score calculations for you.
 
 ---
 
@@ -715,8 +715,8 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
   <tr>
     <td style="padding: 10px; color: #e2e2e2;">
       <strong>Nested Loops</strong>: Using a loop inside another loop lets you compare every projectile to every game object. The outer loop uses <code>i</code>, the inner loop uses <code>j</code>.<br><br>
-      <strong>Collision Detection</strong>: The helper function <code>isCollidingWithProjectile(projectile, object)</code> checks whether a projectile is overlapping a game object, based on their positions and sizes.<br><br>
-      <strong>Collision Handling</strong>: Once a collision is found, calling <code>handleProjectileObjectCollision(i, j)</code> applies the result (such as reducing <code>hp</code>, updating score, or removing the object/projectile).<br><br>
+      <strong>Collision Detection</strong>: The helper function <code>isCollidingWithProjectile(object, projectile)</code> checks whether a projectile is overlapping a game object, based on their positions and sizes.<br><br>
+      <strong>Collision Handling</strong>: Once a collision is found, calling <code>handleProjectileObjectCollision(j, i)</code> applies the result (such as reducing <code>hp</code>, updating score, or removing the object/projectile). The helper expects the projectile index first and the game-object index second.<br><br>
     </td>
   </tr>
 </table>
@@ -815,7 +815,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
 
 3. **Update `currentLevel`**
 
-   - Set `currentLevel` equal to the level at the new index inside the `levels` array.
+   - If `currentLevelIndex` is still within `LEVELS`, set `currentLevel` to the level at that index and call `generateLevel()` to create its objects.
 
 4. **Reset the gameObjects array**
 
@@ -823,7 +823,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
 
 5. **Check if the player reached the final level**
 
-   - After resetting the `gameObjects` array, check if `currentLevelIndex` is greater than or equal to `levels.length`.
+   - After resetting the `gameObjects` array, check if `currentLevelIndex` is greater than or equal to `LEVELS.length`.
    - If it is, that means there are no more levels left.
    - In that case, set `player.winConditionMet` to `true` to mark that the player has completed the game.
 
@@ -838,7 +838,7 @@ When you finish this TODO, Hallebot should be able to shoot obstacles and destro
   <tr>
     <td style="padding: 10px; color: #e2e2e2;">
       <strong>Level Indexing</strong>: <code>currentLevelIndex</code> keeps track of which level the player is currently on. Increasing it points to the next level.<br><br>
-      <strong>Level Data</strong>: Each level’s layout and settings come from the <code>levels</code> array. Updating <code>currentLevel</code> swaps in the new configuration.<br><br>
+      <strong>Level Data</strong>: Each level’s layout and settings come from the <code>LEVELS</code> array. Updating <code>currentLevel</code> swaps in the new configuration, and calling <code>generateLevel()</code> creates the new level’s objects.<br><br>
       <strong>Resetting State</strong>: Clearing <code>gameObjects</code> ensures old objects don’t carry over into the next level.<br><br>
       <strong>Win Condition</strong>: If the player moves past the last level in the list, <code>player.winConditionMet</code> is set to <code>true</code> to indicate victory.
     </td>

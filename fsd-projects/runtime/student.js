@@ -81,9 +81,9 @@ function handleProjectileCollisions() {
     for (var j = 0; j < projectiles.length; j++) {
       var currentProjectile = projectiles[j];
       if (
-        isCollidingWithProjectile(currentProjectile, currentObject) === true
+        isCollidingWithProjectile(currentObject, currentProjectile) === true
       ) {
-        handleProjectileObjectCollision(i, j);
+        handleProjectileObjectCollision(j, i);
       }
     }
   }
@@ -104,9 +104,11 @@ function handleHallebotGenericCollisions() {
 function triggerLevelTransition() {
   // TODO 10: Transition to the next level or show win screen
   currentLevelIndex++;
-  curentLevel = LEVELS[currentLevelIndex];
   gameObjects = [];
   if (currentLevelIndex >= LEVELS.length) {
     player.winConditionMet = true;
+    return;
   }
+  currentLevel = LEVELS[currentLevelIndex];
+  generateLevel();
 }
