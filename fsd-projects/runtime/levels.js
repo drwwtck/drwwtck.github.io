@@ -220,9 +220,39 @@ const LEVELS = [
     gameObjects: [
       //PLATFORMS//
       {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 500,
+        y: groundY - 100,
+        speedX: -2,
+      },
+      //OBSTACLES//
+      {
 
       },
-      //OBSTaCLES//
+      //ENEMIES//
+      {
+
+      },
+      //POWERUPS//
+      {
+
+      },
+      //GOAL//
+      {
+
+      },
+    ],
+  },
+  {
+    name: "Level 3",
+    speed: 0.5,
+    gameObjects: [
+      //PLATFORMS//
+      {
+
+      },
+      //OBSTACLES//
       {
 
       },
@@ -242,7 +272,7 @@ const LEVELS = [
   },
 ];
 
-let currentLevel = LEVELS[0];
+let currentLevel = LEVELS[1];
 let currentLevelIndex = 0;
 // === END LEVELS DEFINITIONS ===
 
