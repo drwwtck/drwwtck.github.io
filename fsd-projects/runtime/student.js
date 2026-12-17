@@ -41,19 +41,39 @@ function generateLevel() {
 
 function create(obj) {
   // TODO 4: Create a game object based on its type and kind
-  if (obj.type === "obstacle") {
-    makeObstacle(obj);
-  } else if (obj.type === "enemy") {
-    makeEnemy(obj);
-  } else if (obj.type === "powerup") {
-    makePowerup(obj);
-  } else if (obj.type === "goal") {
-    makeGoal(obj);
-  } else if (obj.type === "platform") {
-    makePlatform(obj);
+  // if (obj.type === "obstacle") {
+  //   makeObstacle(obj);
+  // } else if (obj.type === "enemy") {
+  //   makeEnemy(obj);
+  // } else if (obj.type === "powerup") {
+  //   makePowerup(obj);
+  // } else if (obj.type === "goal") {
+  //   makeGoal(obj);
+  // } else if (obj.type === "platform") {
+  //   makePlatform(obj);
+  // }
+  /*
+  The Keys are all of the possible string values that can be used... the value is the name of the function call.
+
+  obj.type is the string value that dicatates what is being created, which should match a key in const objType. obj.type would give a string that matches with a key to give make'...'
+
+  objType[obj.type] is a place holder for the name of the function call so once (obj) is added at the end the computer reads it as such
+  */ //conditional added so only 'truthy' runs... only if the type exists so nothing breaks and it skips anything that is undefined//
+
+  /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+  const objType = {
+    obstacle: makeObstacle,
+    enemy: makeEnemy,
+    powerup: makePowerup,
+    goal: makeGoal,
+    platform: makePlatform,
+  };
+
+  if (objType[obj.type]) {
+    objType[obj.type](obj);
   }
 }
-
 function filterObjects(type) {
   // TODO 5: Return only the game objects of the specified type
   var matches = [];

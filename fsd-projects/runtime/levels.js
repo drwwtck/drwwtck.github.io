@@ -2,7 +2,7 @@
 // TODOs 7, 11, and 12 will require changes to this section
 const LEVELS = [
   {
-    name: "Level 1",
+    name: "Level 1: Tutorial",
     speed: 1,
     gameObjects: [
       //PLATFORMS//
@@ -136,11 +136,178 @@ const LEVELS = [
         x: 500,
         y: groundY - 50,
       },
-
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 700,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 900,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1000,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1100,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1200,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1300,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1500,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1700,
+        y: groundY - 300,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1800,
+        y: groundY - 300,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1900,
+        y: groundY - 300,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2000,
+        y: groundY - 300,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2200,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2400,
+        y: groundY - 200,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2650,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2850,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3050,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3250,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3450,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3800,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 4200,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 4600,
+        y: groundY - 50,
+      },
       //OBSTACLES//
-      {},
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 2300,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 2775,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 2975,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 3175,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 3375,
+        y: groundY,
+      },
       //ENEMIES//
-      {},
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 1300,
+        y: groundY - 250,
+        hp: 2,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 1900,
+        y: groundY - 350,
+        hp: 1,
+      },
       //POWERUPS//
       {},
       //GOAL//
@@ -165,7 +332,7 @@ const LEVELS = [
   },
 ];
 
-let currentLevel = LEVELS[0];
+let currentLevel = LEVELS[1];
 let currentLevelIndex = 0;
 // === END LEVELS DEFINITIONS ===
 
