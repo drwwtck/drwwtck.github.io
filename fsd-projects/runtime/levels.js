@@ -5,25 +5,123 @@ const LEVELS = [
     name: "Level 1",
     speed: 1,
     gameObjects: [
-     //PLATFORMS//
+      //PLATFORMS//
       {
-        
+        type: "platform",
+        kind: "basicPlatform",
+        x: 400,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 550,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 700,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 850,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 1000,
+        y: groundY - 150,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2650,
+        y: groundY - 50,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2800,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 2900,
+        y: groundY - 100,
+      },
+      {
+        type: "platform",
+        kind: "basicPlatform",
+        x: 3000,
+        y: groundY - 100,
       },
       //OBSTACLES//
       {
-        
+        type: "obstacle",
+        kind: "spikes",
+        x: 1400,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 1600,
+        y: groundY,
+      },
+      {
+        type: "obstacle",
+        kind: "spikes",
+        x: 1800,
+        y: groundY,
       },
       //ENEMIES//
       {
-       
+        type: "enemy",
+        kind: "bug",
+        x: 2200,
+        y: groundY,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 3000,
+        y: groundY - 150,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 3800,
+        y: groundY,
+        hp: 3,
       },
       //POWERUPS//
       {
-       
+        type: "powerup",
+        kind: "healthUp",
+        x: 1900,
+        y: groundY,
+        contactHealthChange: 30,
+      },
+      {
+        type: "powerup",
+        kind: "healthUp",
+        x: 3400,
+        y: groundY,
+        contactHealthChange: 30,
       },
       //GOAL//
       {
-      
+        type: "goal",
+        kind: "flag",
+        x: 4000,
+        y: groundY,
       },
     ],
   },
@@ -37,25 +135,16 @@ const LEVELS = [
         kind: "basicPlatform",
         x: 500,
         y: groundY - 50,
-        
       },
 
       //OBSTACLES//
-      {
-
-      },
+      {},
       //ENEMIES//
-      {
-
-      },
+      {},
       //POWERUPS//
-      {
-
-      },
+      {},
       //GOAL//
-      {
-
-      },
+      {},
     ],
   },
   {
@@ -63,25 +152,15 @@ const LEVELS = [
     speed: 3,
     gameObjects: [
       //PLATFORMS//
-      {
-
-      },
+      {},
       //OBSTACLES//
-      {
-
-      },
+      {},
       //ENEMIES//
-      {
-
-      },
+      {},
       //POWERUPS//
-      {
-
-      },
+      {},
       //GOAL//
-      {
-
-      },
+      {},
     ],
   },
 ];
