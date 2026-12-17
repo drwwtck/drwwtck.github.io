@@ -26,9 +26,9 @@ const scenery = {
     loopWidth: 2800,
     instances: [
       //main//
-      {x: 0, width: 2800, height: 650, speedX: -2.5},
+      {x: 0, width: 2800, height: 650, speedX: .5},
       //duplicate//
-      {x: 2800, width: 2800, height: 650, speedX: -2.5},
+      {x: 2800, width: 2800, height: 650, speedX: .5},
     ],
   },
   mountainsMiddle: {
@@ -36,9 +36,9 @@ const scenery = {
     loopWidth: 2800,
     instances: [
       //main//
-      {x: 0, width: 2800, height: 650, speedX: -3},
+      {x: 0, width: 2800, height: 650, speedX: 1},
       //duplicate//
-      {x: 2800, width: 2800, height: 650, speedX: -3},
+      {x: 2800, width: 2800, height: 650, speedX: 1},
     ],
   },
   mountainsFront: {
@@ -46,9 +46,9 @@ const scenery = {
     loopWidth: 2800,
     instances: [
       //main//
-      {x: 0, width: 2800, height: 650, speedX: -3.5},
+      {x: 0, width: 2800, height: 650, speedX: 1.5},
       //duplicate//
-      {x: 2800, width: 2800, height: 650, speedX: -3.5},
+      {x: 2800, width: 2800, height: 650, speedX: 1.5},
     ],
   },
 };

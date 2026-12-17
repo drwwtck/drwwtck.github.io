@@ -5,7 +5,7 @@ function moveScenery() {
   const frontMountains = scenery.mountainsFront.instances;
 
   for (let i = 0; i < backMountains.length; i++) {
-    backMountains[i].x += backMountains[i].speedX + currentLevel.speed;
+    backMountains[i].x -= backMountains[i].speedX + currentLevel.speed;
     const overlap = 20;
     const loopedDist = backMountains[i].width - overlap;
     if (backMountains[i].x + backMountains[i].width < 0) {
@@ -13,7 +13,7 @@ function moveScenery() {
     }
   }
   for (let i = 0; i < midMountains.length; i++) {
-    midMountains[i].x += midMountains[i].speedX + currentLevel.speed;
+    midMountains[i].x -= midMountains[i].speedX + currentLevel.speed;
     const overlap = 150;
     const loopedDist = midMountains[i].width - overlap;
     if (midMountains[i].x + midMountains[i].width < 0) {
@@ -21,7 +21,7 @@ function moveScenery() {
     }
   }
   for (let i = 0; i < frontMountains.length; i++) {
-    frontMountains[i].x += frontMountains[i].speedX + currentLevel.speed;
+    frontMountains[i].x -= frontMountains[i].speedX + currentLevel.speed;
     const overlap = 20;
     const loopedDist = frontMountains[i].width - overlap;
     if (frontMountains[i].x + frontMountains[i].width < 0) {
@@ -70,7 +70,7 @@ function moveGameObjects(objectList) {
   // TODO 6: Move all game objects of a single type based on speeds
   for (let i = 0; i < objectList.length; i++) {
     let obj = objectList[i];
-    obj.x += obj.speedX - currentLevel.speed;
+    obj.x -= currentLevel.speed + obj.speedX;
   }
 }
 
