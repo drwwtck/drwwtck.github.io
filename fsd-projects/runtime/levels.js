@@ -367,7 +367,12 @@ const LEVELS = [
       //POWERUPS//
       {},
       //GOAL//
-      {},
+      {
+        type: "goal",
+        kind: "flag",
+        x: 500,
+        y: groundY,
+      },
     ],
   },
 ];
