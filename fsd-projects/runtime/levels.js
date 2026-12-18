@@ -109,13 +109,7 @@ const LEVELS = [
         y: groundY,
         contactHealthChange: 30,
       },
-      {
-        type: "powerup",
-        kind: "healthUp",
-        x: 3400,
-        y: groundY,
-        contactHealthChange: 30,
-      },
+       
       //GOAL//
       {
         type: "goal",
@@ -247,19 +241,19 @@ const LEVELS = [
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 3800,
+        x: 4000,
         y: groundY - 50,
       },
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 4200,
+        x: 4400,
         y: groundY - 50,
       },
       {
         type: "platform",
         kind: "basicPlatform",
-        x: 4600,
+        x: 4800,
         y: groundY - 50,
       },
       //OBSTACLES//
@@ -308,10 +302,56 @@ const LEVELS = [
         y: groundY - 350,
         hp: 1,
       },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 4000,
+        y: groundY - 100,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 4400,
+        y: groundY - 100,
+        hp: 1,
+      },
+      {
+        type: "enemy",
+        kind: "bug",
+        x: 4800,
+        y: groundY - 100,
+        hp: 1,
+      },
       //POWERUPS//
-      {},
+      {
+        type: "powerup",
+        kind: "healthUp",
+        x: 2225,
+        y: groundY - 150,
+        contactHealthChange: 30,
+      },
+      {
+        type: "powerup",
+        kind: "healthUp",
+        x: 3800,
+        y: groundY,
+        contactHealthChange: 30,
+      },
+      {
+        type: "powerup",
+        kind: "healthUp",
+        x: 5000,
+        y: groundY,
+        contactHealthChange: 30,
+      },
       //GOAL//
-      {},
+      {
+        type: "goal",
+        kind: "flag",
+        x: 5500,
+        y: groundY,
+      },
     ],
   },
   {
@@ -332,7 +372,7 @@ const LEVELS = [
   },
 ];
 
-let currentLevel = LEVELS[1];
+let currentLevel = LEVELS[0];
 let currentLevelIndex = 0;
 // === END LEVELS DEFINITIONS ===
 
